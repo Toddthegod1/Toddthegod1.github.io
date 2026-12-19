@@ -9,21 +9,23 @@
     - Parsed raw game logs from 40+ seminar wargames (resident and distance-education students) into one analysis-ready dataset, then mapped troop movement and engagement patterns with turn-by-turn movement flows and arrival/departure heatmaps.
     - Redesigned student achievement report templates with standardized branding, color-coded indicators, and multi-year trend arrows for leadership review.
     - Built and deployed an interactive HTML/JavaScript alumni dashboard for the PKSOI internship program, with a force-simulation bubble chart and career/employer breakdowns.
+    - Developing a virtual interface for TheaterComplex, the Center for Strategic Leadership's educational wargame.
 
 - org: Dickinson College
   role: AI Software Developer
   team: Devil Labs
   location: Carlisle, PA
-  dates: 2026 – Present
+  dates: Jul 2026 – Present
   current: true
   points:
-    - Building Benny, an AI campus assistant that answers Dickinson-specific student questions about offices, services, policies, and campus life.
-    - Designing web-scraping pipelines that collect campus information and structure it so the chatbot can answer reliably.
+    - Building Benny, a retrieval-based AI campus assistant covering 25+ areas of campus life, developed with the college's CIO office after placing as a finalist in Dickinson's Innovation Competition.
+    - Connected it to live campus data (dining menus, course search, shuttle times, academic calendar) refreshed by scheduled GitHub Actions jobs, with automated tests and stress tests that measure answer quality.
+    - Readied it for campus launch with Microsoft single sign-on, streaming responses, a mobile-friendly interface, and an admin dashboard that tracks cost per question and errors.
 
 - org: Dickinson College
   role: Computer Science Tutor & Data Help Room Assistant
   location: Carlisle, PA
-  dates: Present
+  dates: Aug 2026 – Present
   current: true
   points:
     - Tutor students in COMP 132 (Principles of Object-Oriented Programming) through office hours and lab support on Java, class design, and debugging.
